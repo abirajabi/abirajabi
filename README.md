@@ -2,9 +2,9 @@ Hi 👋 My name is Naufal Rajabi
 ==============================
 Software Developer
 ------------------
-I've been working as a Software Developer for 2 years, mostly in mobile application development with Flutter framework. I'm planning to expand my skill in other programming languages and frameworks.
+I've been working as a Software Developer for 3 years, mostly in mobile application development with Flutter framework. I'm planning to expand my skill in other programming languages and frameworks.
 
-* 🌍  I'm based in Jakarta, Indonesia
+* 🌍  I'm based in Bandung, Indonesia
 * 🖥️  See my portfolio at [at my website (not done yet, XD).](http://naufalrajabi.my.id)
 * ✉️  You can contact me at [abinaufal71@gmail.com](mailto:abinaufal71@gmail.com)
 * 🧠  I'm learning everything about programming, mostly design pattern and system design.
